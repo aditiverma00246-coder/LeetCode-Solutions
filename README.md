@@ -6,14 +6,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
+| [1463-cherry-pickup-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/1463-cherry-pickup-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
+| [1463-cherry-pickup-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/1463-cherry-pickup-ii) |
 ## Matrix
 |  |
 | ------- |
 | [0063-unique-paths-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
+| [1463-cherry-pickup-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/1463-cherry-pickup-ii) |
 <!---LeetCode Topics End-->
