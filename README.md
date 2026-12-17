@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0518-coin-change-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/1463-cherry-pickup-ii) |
 ## Dynamic Programming
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0063-unique-paths-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0416-partition-equal-subset-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0518-coin-change-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 | [0931-minimum-falling-path-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/1463-cherry-pickup-ii) |
 ## Matrix
@@ -25,8 +27,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+| [0518-coin-change-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
