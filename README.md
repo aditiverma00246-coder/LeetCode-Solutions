@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0673-number-of-longest-increasing-subsequence](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
 | [0931-minimum-falling-path-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/1463-cherry-pickup-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0097-interleaving-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -88,4 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0673-number-of-longest-increasing-subsequence) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
