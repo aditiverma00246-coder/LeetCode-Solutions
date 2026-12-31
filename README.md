@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0063-unique-paths-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0097-interleaving-string) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0072-edit-distance](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0097-interleaving-string](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0097-interleaving-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0516-longest-palindromic-subsequence) |
@@ -98,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Recursion
+|  |
+| ------- |
+| [0010-regular-expression-matching](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 <!---LeetCode Topics End-->
