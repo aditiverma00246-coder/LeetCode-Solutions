@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0010-regular-expression-matching](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0063-unique-paths-ii](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0063-unique-paths-ii) |
 | [0072-edit-distance](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0072-edit-distance) |
+| [0091-decode-ways](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0097-interleaving-string) |
 | [0300-longest-increasing-subsequence](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0416-partition-equal-subset-sum) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0010-regular-expression-matching](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 | [0072-edit-distance](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0072-edit-distance) |
+| [0091-decode-ways](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0091-decode-ways) |
 | [0097-interleaving-string](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0097-interleaving-string) |
 | [0516-longest-palindromic-subsequence](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/aditiverma00246-coder/LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
